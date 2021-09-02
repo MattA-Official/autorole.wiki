@@ -3,9 +3,9 @@ The following is a configuration file reference for the Autorole bot. You can cr
 ## Table Of Contents
 
 - [Global Settings](#global-settings)
-  * [username - *optional*](#username----optional-)
-  * [avatar - *optional*](#avatar----optional-)
-  * [activity - *optional*](#activity----optional-)
+  * [username - *optional*](#username---optional)
+  * [avatar - *optional*](#avatar---optional)
+  * [activity - *optional*](#activity---optional)
   * [guild](#guild)
 - [Permissions](#permissions)
   * [Admins](#admins)
