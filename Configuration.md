@@ -1,0 +1,1 @@
+The following is a configuration file reference for the Autorole bot. You can create your own configuration in `config.yaml`
